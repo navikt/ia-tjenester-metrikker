@@ -103,7 +103,7 @@ dependencyManagement {
     extra["flyway.version"] = flywayVersion
     dependencies {
         dependency("com.google.guava:guava:33.8.0-jre")
-        dependency("no.nav.security:mock-oauth2-server:6.1.5")
+        dependency("no.nav.security:mock-oauth2-server:7.0.2")
     }
     imports {
         /*
