@@ -2,7 +2,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
     kotlin("jvm") version "2.4.21"
     kotlin("plugin.spring") version "2.4.21"
@@ -15,7 +15,7 @@ val logbackEncoderVersion = "9.0"
 val mockkVersion = "1.14.13"
 val navTokenSupportVersion = "5.0.30"
 val postgresqlVersion = "42.7.15"
-val prometheusVersion = "1.17.2"
+val prometheusVersion = "1.18.0"
 val springdocOpenapiVersion = "1.8.0"
 
 group = "no.nav.arbeidsgiver"
