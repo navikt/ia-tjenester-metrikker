@@ -4,8 +4,8 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 plugins {
     id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.spring") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.spring") version "2.5.0"
     application
 }
 
@@ -103,7 +103,7 @@ dependencyManagement {
     extra["flyway.version"] = flywayVersion
     dependencies {
         dependency("com.google.guava:guava:33.8.0-jre")
-        dependency("no.nav.security:mock-oauth2-server:6.1.5")
+        dependency("no.nav.security:mock-oauth2-server:7.0.2")
     }
     imports {
         /*
