@@ -4,18 +4,18 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 plugins {
     id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.spring") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.spring") version "2.5.0"
     application
 }
 
-val arrowKtVersion = "2.3.0.1"
-val flywayVersion = "13.13.0"
+val arrowKtVersion = "2.4.0"
+val flywayVersion = "13.15.0"
 val logbackEncoderVersion = "9.0"
 val mockkVersion = "1.14.13"
 val navTokenSupportVersion = "5.0.30"
 val postgresqlVersion = "42.7.15"
-val prometheusVersion = "1.18.0"
+val prometheusVersion = "1.18.1"
 val springdocOpenapiVersion = "1.8.0"
 
 group = "no.nav.arbeidsgiver"
@@ -85,13 +85,13 @@ dependencies {
     compileOnly("jakarta.servlet:jakarta.servlet-api:6.1.0")
 
     // Test dependencies
-    testImplementation("com.h2database:h2:2.5.252")
+    testImplementation("com.h2database:h2:2.6.260")
     testImplementation("org.jetbrains.kotlin:kotlin-test")
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.springframework.boot:spring-boot-micrometer-metrics-test")
     testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
     testImplementation("no.nav.security:token-validation-spring-test:$navTokenSupportVersion")
-    testImplementation("org.wiremock.integrations:wiremock-spring-boot:4.4.3")
+    testImplementation("org.wiremock.integrations:wiremock-spring-boot:4.4.5")
     testImplementation("io.mockk:mockk:$mockkVersion")
 
     developmentOnly("org.springframework.boot:spring-boot-devtools")
@@ -103,7 +103,7 @@ dependencyManagement {
     extra["flyway.version"] = flywayVersion
     dependencies {
         dependency("com.google.guava:guava:33.8.0-jre")
-        dependency("no.nav.security:mock-oauth2-server:6.1.5")
+        dependency("no.nav.security:mock-oauth2-server:8.1.0")
     }
     imports {
         /*
@@ -113,8 +113,8 @@ dependencyManagement {
          */
 
         // versjoner < 2.21.1 har sårbarhet. inkludert i spring-boot, diverse steder
-        mavenBom("com.fasterxml.jackson:jackson-bom:2.23.0")
+        mavenBom("com.fasterxml.jackson:jackson-bom:2.23.1")
         // versjoner < 3.1.0 har sårbarhet. inkludert i spring-boot, diverse steder
-        mavenBom("tools.jackson:jackson-bom:3.3.0")
+        mavenBom("tools.jackson:jackson-bom:3.3.1")
     }
 }
